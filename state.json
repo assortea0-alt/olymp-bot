@@ -281,7 +281,7 @@
     "14.01",
     "17.11"
    ],
-   "fails": 57
+   "fails": 58
   },
   "https://sch-olymp.spbu.ru/": {
    "dates": [
@@ -353,7 +353,7 @@
   },
   "https://uc1.1c.ru/lp/olimpiada-nashe-buduschee/uchastnikam/": {
    "dates": [],
-   "fails": 132
+   "fails": 133
   },
   "https://sesc.nsu.ru/olymp-vsesib/sections/informatics/": {
    "dates": [
@@ -1166,5 +1166,5 @@
    "reg": "НЕ ПОДТВЕРЖДЕНО"
   }
  },
- "last_run": "2026-12-26T11:20:11"
+ "last_run": "2026-12-26T17:56:35"
 }
