@@ -216,7 +216,7 @@
     "15.01.2027",
     "31.10.2026"
    ],
-   "fails": 0
+   "fails": 1
   },
   "https://olymp.hse.ru/mmo/": {
    "dates": [
@@ -282,7 +282,7 @@
     "14.01",
     "17.11"
    ],
-   "fails": 63
+   "fails": 64
   },
   "https://sch-olymp.spbu.ru/": {
    "dates": [
@@ -354,7 +354,7 @@
   },
   "https://uc1.1c.ru/lp/olimpiada-nashe-buduschee/uchastnikam/": {
    "dates": [],
-   "fails": 138
+   "fails": 139
   },
   "https://sesc.nsu.ru/olymp-vsesib/sections/informatics/": {
    "dates": [
@@ -1170,5 +1170,5 @@
    "reg": "НЕ ПОДТВЕРЖДЕНО"
   }
  },
- "last_run": "2026-12-29T13:11:16"
+ "last_run": "2026-12-29T20:39:28"
 }
